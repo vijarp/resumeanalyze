@@ -1,0 +1,28 @@
+{
+  "_comment": "Curated lowercase skill phrases matched as substrings in resume/JD text",
+  "programming_languages": [
+    "python", "java", "javascript", "typescript", "c++", "c#", "go", "golang", "rust",
+    "ruby", "php", "swift", "kotlin", "scala", "r programming", "matlab"
+  ],
+  "ml_data_science": [
+    "machine learning", "deep learning", "tensorflow", "pytorch", "keras", "scikit-learn",
+    "pandas", "numpy", "nlp", "natural language processing", "computer vision", "llm",
+    "xgboost", "lightgbm", "statistics", "a/b testing", "experimentation"
+  ],
+  "web_development": [
+    "react", "angular", "vue", "node.js", "next.js", "django", "flask", "fastapi",
+    "graphql", "rest api", "html", "css", "tailwind"
+  ],
+  "databases": [
+    "sql", "postgresql", "mysql", "mongodb", "redis", "snowflake", "bigquery",
+    "elasticsearch", "dynamodb"
+  ],
+  "cloud_devops": [
+    "aws", "azure", "gcp", "google cloud", "docker", "kubernetes", "terraform",
+    "ci/cd", "jenkins", "github actions", "ansible"
+  ],
+  "soft_skills": [
+    "leadership", "mentoring", "stakeholder management", "cross-functional",
+    "communication", "agile", "scrum"
+  ]
+}
